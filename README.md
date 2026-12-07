@@ -6,7 +6,7 @@ Dual-degree **Computer Engineering & Mechanical Engineering** student at the **U
 
 ### Research & Industry
 
-* **Space Mobility Research Group (UM Aerospace Engineering)**: Supporting a U.S. Space Force research project under the Space Power and Propulsion for Agility, Responsiveness, and Resilience (SPAR) Initiative.
+- **Space Mobility Research Group (UM Aerospace Engineering):** Supporting a U.S. Space Force research project under the SPAR Initiative. Built a full-stack 3D/2D orbital transfer and GEO slot repositioning GUI (React, Three.js, FastAPI, MATLAB) with a portable Windows distribution, presented at the SPAR Year 2 Annual Review.
 * **Oxylus Energy (UM Perot Jain TechLab)**: Partnered with a startup over two semesters to build a high performance data pipeline, automated failure classification engine, interactive visualization dashboard, and desktop analytics suite for electrochemical CO₂ reduction experiments.
 * **Optimal Design Laboratory (UM Mechanical Engineering)**: Studying the use of AI in design science education.
 
